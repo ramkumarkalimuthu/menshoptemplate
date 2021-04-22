@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+   <title>Men Shopping</title>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+   <link rel="stylesheet" type="text/css" href="css/slick-theme.css">
+   <link rel="stylesheet" type="text/css" href="css/slick.css">
+     <link rel="stylesheet" href="css/animate.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/latest/TweenMax.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/latest/plugins/ScrollToPlugin.min.js"></script>
+   <script src="js/jquery-3.2.1.js"></script>
+   <script src="js/bootstrap.min.js"></script>
+   <script src="js/slick.min.js"></script>
+    <script src="js/common.js"></script>
+	
+	<script src="js/wow.js"></script>
+              <script>
+              new WOW().init();
+              </script>
+ </head>
+
+ <body class="template_home">
+<script>
+function openSearch() {
+    document.getElementById("myOverlay").style.display = "block";
+}
+
+function closeSearch() {
+    document.getElementById("myOverlay").style.display = "none";
+}
+</script>
+<header id="topbar" class="clearfix">
+ <div class="container-fluid header">
+  <div class="container">
+  <div class="navagation col-xs-5 col-sm-5 col-md-5 col-lg-5 ">
+   <nav class="navbar" id="topnav">
+	 <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+        <span class="icon-bar"></span>
+         <span class="icon-bar"></span>
+         <span class="icon-bar"></span> 
+       </button>
+	  
+	   <button type="submit" class="search-submi hidden-sm hidden-md hidden-lg openBtn" onclick="openSearch()" id="search-submit" >
+	   <i class="fa fa-search"></i></button>
+	   
+	   
+	   
+	   
+	  </div> 
+   <div class="collapse navbar-collapse" id="myNavbar">
+     <ul class="nav navbar-nav">
+	  <li class="nav-item"><a class="nav-item" href="#">HOME</a></li>
+      <li class="dropdown nav-item"> <a class="dropdown-toggle nav-item" data-toggle="dropdown" href="#">SHOP <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+           <li><a class="nav-item"  href="shop.html">Shop Without Sidebar</a></li>
+          <li><a class="nav-item"  href="shop_with_sidebar.html">Shop With Sidebar</a></li>
+          <li><a class="nav-item" href="productdetails.html">T-SHIRTS</a></li>
+        </ul>
+       </li>
+	   <li class="dropdown nav-item"><a class="dropdown-toggle nav-item" data-toggle="dropdown" href="#">BLOG <span class="caret"></span></a>
+         <ul class="dropdown-menu">
+           <li><a class="nav-item" href="blog.html">BLOG-1</a></li>
+           <li><a class="nav-item" href="#">BLOG-2</a></li>
+           <li><a class="nav-item" href="#">BLOG-3</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-item" href="about.html">ABOUT US</a></li>
+        <li class="nav-item"><a class="nav-item" href="contact.html">CONTACT US</a></li>
+	   </ul>
+	  <!--NAVBAR-RIGHT-->
+	 
+  	</div>
+   </nav>
+   </div>
+  
+    <div class="logo_header col-xs-2 col-sm-2 col-md-2 col-lg-2">
+	<div class="logo-design">
+	 <a href="index.html">    <img src="image/logo-1.png" class="logoimage img-responsive" alt="image"></a>
+    </div>
+	</div>
+	<div class="menubar col-xs-5 col-sm-5 col-md-5 col-lg-5">
+	<nav class="navbar">
+	 <div class="navbar-header">
+      <button type="button" class="navbar-toggle navbar-menutoggle" data-toggle="collapse" data-target="#mymenubar">
+        <span class="icon-bar"></span>
+         <span class="icon-bar"></span>
+         <span class="icon-bar"></span> 
+       </button>
+	   	   <a href="" class="cart-submi hidden-sm hidden-md hidden-lg" ><i class="fa fa-shopping-cart"></i></a>
+	  </div> 
+	   <div class="collapse navbar-collapse" id="mymenubar">
+   <ul class="nav navbar-nav navbar-right">
+	   <li class="menu_item hidden-xs"><a href="#" id="searchtoggl" class="menu-item openBtn" onclick="openSearch()">SEARCH</a></li>
+       <li class="menu_item"><a class="menu-item"  href="#">WISHLIST</a></li>
+	   <li class="menu_item"><a class="menu-item"  href="#">MY ACCOUNT </a></li>
+       <li class="menu_item"><a class="menu-item"  href="#">CHECKOUT</a></li>
+       <li class="menu_item hidden-xs"><a class="menu-item"  href="#"><span class="badge">0</span>CART</a></li>
+	 </ul>
+      </div>
+	  </nav>
+  </div>
+ </div>
+</div>
+</header> <!--end-->
+
+<div id="myOverlay" class="overlay_search">
+  <span class="closebtn" onclick="closeSearch()" title="Close Overlay">×</span>
+  <div class="overlay-content">
+    <form action="/action_page.php">
+      <input type="text" placeholder="Search.." name="search">
+      <button type="submit"><i class="fa fa-search"></i></button>
+    </form>
+  </div>
+</div>
+
+
+   <!--Carousel-->
+   <div class="slider_section">
+  <div class="container-fluid">
+    <div id="myCarousel" class="carousel slide" data-ride="carousel">
+     <div class="carousel-inner">
+      <div class="item active">
+       <img src="image/banner_1.jpg" class="banner_image" alt="Los Angeles" >
+      </div>
+	  <div class="item">
+       <img src="image/banner_2.jpg"lass="banner_image" alt="Los Angeles">
+      </div>
+      </div>
+      </div>
+   </div>
+ 
+ <div class="subbannersection">
+    <div class ="container">
+       <div class="subbanner_section">
+        <div class="col-lg-6 col-sm-6 col-md-6 col-xs-12 subbanner wow fadeIn">
+	    <a href="shop.html">   <div class="sub_banner">
+	        <div class="subbannereffect">
+	          <p class="imgtext">NEW COLLECTIONS</p>
+	        </div>
+	  </div></a>
+	 </div>
+	 <div class="col-lg-6 col-sm-6 col-md-6 col-xs-12  subbanner wow fadeIn">
+	 	   <a href="shop.html">  <div class="sub_banner sub_banners">
+	  	  <div class="subbannereffect">
+	   <p class="imgtext"> OFFER TODAY</p>
+	  </div>
+	 </div></a>
+ </div><!--end-->
+ </div>
+ </div>
+ </div>
+ <div class="space hidden-sm hidden-xs">
+ </div>
+ </div>
+ <!--section first-->
+ 
+ <div class="welcomesection">
+  <div class="container">
+   <div class="row">
+    <div class=" welcome_sec col-lg-6 col-sm-6 col-md-6 col-xs-12 wow slideInLeft">
+      <h1 class="headingcontent">VIX EA UNUM SCIBENTUR TE EAM IGNOTA AUDIAM DISSENTIAS</h1>	
+	  <p class="content_sectionfirst">
+	Lorem ipsum dolor sit amet, te unum velit reprehendunt sea, ullum aeterno pertinax 
+	  eam id. Ne quas harum tibique nec, ne quod audiam voluptatum pro. Ornatus gloriatur 
+	  disputando in quo. Per at dicat dolorum, ei debet accusamus sit. Per ei melius iisque, 
+	  est ne movet animal tacimates, mea te harum persecuti. Est ea pertinax efficiantur.Mundi 
+	  vivendo no mei, graeci sapientem liberavisse nam an, aperiam maiestatis vituperatoribus cu vim. 
+	  Prima adhuc forensibus cu sea,
+	  </p>
+	  <div class="sectionfirst_button">
+	  <a href="blogdetail.html" class="btn btn-text"> READ MORE</a>
+	  </div>
+	</div>
+	  <div class=" welcome-section col-lg-6 col-sm-6 col-md-6 col-xs-12 wow slideInRight ">
+	   <img class="img-responsive" src="image/shoe-image.jpg" alt="image">
+	  </div>
+   </div>
+  </div>
+ </div>
+<!--end-->
+ 
+ <!--section second its slider-->
+ 
+ <div class="container-fluid sectionsecond">
+    <div class="container">
+      <div class="bestseller  wow fadeIn">
+       <p class="heading">&nbsp;BEST SELLER</p>
+       </div>
+     <div class="row">
+	   <div class="bestsellerslider col-lg-12 col-sm-12 col-md-12 col-xs-12 wow slideInUp " role="toolbar">
+	   <div class="imagecontainer col-lg-3 col-sm-3 col-md-3 col-xs-12 ">
+	 <div class="image-container">
+	   <div class="border images_height">
+	     <a href="productdetails.html"> <img src="image/image-1.jpg" alt="image"  class=" img-responsive slick"></a>
+		 </div>
+		<div class="middles_hover">
+           	<ul class="hover-icons">
+			 <li class="hoveritems"><a href=""><img src="image/chart.png" alt="icons"></a></li>
+			  <li class="hoveritems"><a href=""><img src="image/heart.png" alt="icons"></a></li>
+			  <li class="hoveritems"><a href=""><img src="image/search.png" alt="icons"></a></li>
+			 <li class="hoveritems"><a href=""><img src="image/compare.png" alt="icons"></a></li>
+			</ul>
+			</div>
+            
+		<div class="item_details bestsellername">
+	     <p class="item_name"> <a class="item_name" href="productdetails.html">Cap </a></p>
+	     <p class="item_price">$100.00 </p>
+	   </div>
+	    </div>
+	  </div>
+	  	   
+	  <div class="imagecontainer col-lg-3 col-sm-3 col-md-3 col-xs-12 ">
+	    <div class="image-container">
+		<div class="border images_height">
+	     <a href="productdetails.html"> <img src="image/image-2.jpg" alt="image"  class="img-responsive slick"></a>
+		  </div>
+ <div class="middles_hover">
+           	<ul class="hover-icons">
+			  <li class="hoveritems"><a href=""><img src="image/chart.png" alt="icons"></a></li>
+			  <li class="hoveritems"><a href=""><img src="image/heart.png" alt="icons"></a></li>
+			  <li class="hoveritems"><a href=""><img src="image/search.png" alt="icons"></a></li>
+			  <li class="hoveritems"><a href=""><img src="image/compare.png" alt="icons"></a></li>
+			</ul>
+			</div>
+          
+	    <div class="item_details bestsellername">
+	      <p class="item_name"> <a class="item_name" href="productdetails.html">Trouser</a> </p>
+	      <p class="item_price">$110</p>
+	    </div>
+		</div>
+		</div>
+	   
+	   <div class="imagecontainer col-lg-3 col-sm-3 col-md-3 col-xs-12 ">
+	      <div class="image-container">
+		  <div class="border images_height">
+		   <a href="productdetails.html"><img src="image/image-3.jpg" alt="image"  class=" img-responsive slick"></a>
+		   </div>
+		    <div class="middles_hover">
+         
+			<ul class="hover-icons">
+			     <li class="hoveritems"><a href=""><img src="image/chart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/heart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/search.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/compare.png" alt="icons"></a></li>
+			</ul>
+			</div>
+        
+	   	  <div class="item_details bestsellername">
+	        <p class="item_name"><a class="item_name" href="productdetails.html">Shirt</a></p>
+	        <p class="item_price">$130.00 </p>
+	       </div>
+		  </div>
+		 
+		</div>
+		
+	   <div class="imagecontainer col-lg-3 col-sm-3 col-md-3 col-xs-12 ">
+	      <div class="image-container">
+		  <div class="border images_height">
+	        <a href="productdetails.html"><img src="image/image-4.jpg" alt="image"  class="img-responsive slick"></a>
+			</div>
+ <div class="middles_hover">
+           		<ul class="hover-icons">
+			     <li class="hoveritems"><a href=""><img src="image/chart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/heart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/search.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/compare.png" alt="icons"></a></li>
+			</ul>
+			</div>
+            
+	  	   <div class="item_details bestsellername">
+	           <p class="item_name"><a class="best" href="productdetails.html">Shoe</a></p>
+	           <p class="item_price">$140.00 </p>
+	        </div>
+		  </div>
+		   
+		</div>
+	  </div>
+	</div>
+   </div>
+  </div><!--end-->
+ 
+ 
+<!--sectionthird-->
+
+<div class="container-fluid sectionthird">
+ <div class="container">
+  <div class="row">
+  <div class="seasonsales col-lg-12 col-sm-12 col-md-12 col-xs-12">
+   <div class="man_image col-lg-6 col-sm-6 col-md-6 col-xs-12 wow slideInLeft ">
+     <img class="img-responsive man-image" src="image/men-in-banner.png" alt="image">
+    </div>  
+
+    <div class="sales_sean col-lg-6 col-sm-6 col-md-6 col-xs-12 wow slideInRight">
+	 <div class="sales_text">
+	  <p class="seasontext"> SEASON SALE</p>
+	  <p class="offer_text">BUY 1 & GET 1</p> 
+     <div class="buymore">	  
+	  	  <div class="sectionfirst_buttons">
+	  <a href="" class="btn btn-texts"> BUY NOW</a>
+	  </div>
+	  </div>
+	  
+  </div>
+</div>
+</div>
+</div>
+</div>
+</div><!--End-->
+ <!-- sectiofour FUTURED PRODUCTS-->
+ 
+ <div class="container-fluid sectionfour">
+  <div class="container">
+  <div class="bestseller wow fadeIn">
+       <p class="heading">&nbsp;FUTURED PRODUCTS</p>
+       </div>
+   <div class="row">
+   <div class="futureditem col-lg-12 col-sm-12 col-md-12 col-xs-12">
+     <div class="futured_item col-lg-6 col-sm-6 col-md-6 col-xs-12 ">
+	 
+	  <div class="row">
+	     <div class="product_item col-lg-6 col-sm-6 col-md-6 col-xs-12 wow fadeIn ">
+		   <div class="image-container">
+		   <div class="border imageheight">
+	        <a href="productdetails.html"> <img src="image/image-5.jpg" alt="image"  class=" img-responsive slick productimage"></a>
+			 </div>
+			 <div class="middles_hover">
+            
+			<ul class="hover-icons">
+			     <li class="hoveritems"><a href=""><img src="image/chart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/heart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/search.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/compare.png" alt="icons"></a></li>
+			</ul>
+			</div>
+         
+			 
+		   <div class="item_details">
+	         <p class="item_name"> <a class="item_name" href="productdetails.html">T-Shirt</a></p>
+	         <p class="item_price">$100.00 </p>
+	        </div>
+	       </div>
+		  </div>
+		 
+		  <div class="product_item col-lg-6 col-sm-6 col-md-6 col-xs-12 wow fadeIn  ">
+		      <div class="image-container">
+			  <div class="border imageheight">
+	           <a href="productdetails.html"><img src="image/image-6.jpg" alt="image"  class=" img-responsive slick productimage"></a>
+			   </div>
+			   <div class="middles_hover">
+          
+			<ul class="hover-icons">
+			     <li class="hoveritems"><a href=""><img src="image/chart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/heart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/search.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/compare.png" alt="icons"></a></li>
+			</ul>
+
+            </div>
+		        <div class="item_details">
+	             <p class="item_name"><a class="item_name" href="productdetails.html">Cooling Glass</a></p>
+	             <p class="item_price">$120.00 </p>
+	           </div>
+	          </div>
+		   </div>
+	   </div>
+	  
+	  <div class="row feature-product">
+	          <div class="product_item col-lg-6 col-sm-6 col-md-6 col-xs-12 wow fadeIn ">
+		       <div class="image-container">
+			   <div class="border imageheight">
+	             <a href="productdetails.html"><img src="image/image-7.jpg" alt="image"  class=" img-responsive slick productimage"></a>
+				 </div>
+				 <div class="middles_hover">
+         
+			<ul class="hover-icons">
+			     <li class="hoveritems"><a href=""><img src="image/chart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/heart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/search.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/compare.png" alt="icons"></a></li>
+			</ul>
+		
+            </div>
+		          <div class="item_details">
+	             <p class="item_name"><a class="item_name" href="productdetails.html">Shirt</a></p> 
+	               <p class="item_price">$130.00 </p>
+	             </div>
+	            </div>
+		       </div>
+		 
+		    <div class="product_item col-lg-6 col-sm-6 col-md-6 col-xs-12 wow fadeIn  ">
+		       <div class="image-container">
+			   <div class="border imageheight">
+	             <a href="productdetails.html"><img src="image/image-8.jpg" alt="image"  class=" img-responsive slick productimage"></a>
+				 </div>
+				  <div class="middles_hover">
+          
+			<ul class="hover-icons">
+			     <li class="hoveritems"><a href=""><img src="image/chart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/heart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/search.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/compare.png" alt="icons"></a></li>
+			</ul>
+		
+            </div>
+		         <div class="item_details">
+	             <p class="item_name"><a class="item_name" href="productdetails.html">Slipper</a></p>
+	               <p class="item_price">$140.00 </p>
+	            </div>
+	           </div>
+		      </div>
+	    </div>
+	    </div>
+		
+		 <div class="futured_items col-lg-6 col-sm-6 col-md-6 col-xs-12 wow fadeIn  ">
+		     	<div class="image-container">
+				<div class="watch border">
+	              <a href="productdetails.html"><img src="image/image-9.jpg" alt="image"  class=" img-responsive slick "></a></div>
+				  <div class="middles_hover">
+        		  <ul class="hover-icons">
+			     <li class="hoveritems"><a href=""><img src="image/chart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/heart.png" alt="icons"></a></li>
+			     <li class="hoveritems"><a href=""><img src="image/search.png" alt="icons"></a></li>
+			      <li class="hoveritems"><a href=""><img src="image/compare.png" alt="icons"></a></li>
+			</ul>
+			
+            </div>
+		         <div class="item_details">
+	              <p class="item_name"><a class="item_name" href="productdetails.html">Watch</a></p>
+	               <p class="item_price">$150.00 </p>
+	            </div>
+	            </div>
+		  </div>
+		   </div>
+		 </div>
+     </div>
+   </div><!--End-->
+ 
+ <!-- sectionfive blog post-->
+ 
+  <div class="container-fluid sectionfive">
+    <div class="container">
+     <div class="bestseller wow fadeInUp ">
+       <p class="heading">&nbsp;BLOG POST</p>
+       </div>
+     <div class="row">
+	  <div class="blogpost_image col-lg-12 col-sm-12 col-md-12 col-xs-12 wow slideInUp  " role="toolbar">
+	    
+		<div class="blog_image col-lg-4 col-sm-4 col-md-4 col-xs-12 ">
+	     <div class="blog_post">
+		 <div class="img_hover">
+		 <a href="blog.html"> <img class="img-responsive slick " src="image/blog_one.jpg" alt="images"></a>
+		  <div class="overlay">
+           <ul class="hovers-icons">
+			<li class="hoveritems"><img src="image/white_heart.png" alt="icons"></li>
+			<li class="hoveritems"><img src="image/white_chat.png" alt="icons"></li>
+			</ul>
+	</div>
+            </div>
+		  
+	 <div class="blogcontent">
+			 <p class="contenthead"><a href="blog.html" class="contenthead">Sed ut perspiciatis unde omnis</a></p>
+			 <p class="contentdes">Admin&verbar;22-06-2018</p>
+			</div>
+         	 </div>
+	      </div>
+		  
+		  <div class="blog_image col-lg-4 col-sm-4 col-md-4 col-xs-12 ">
+	     <div class="blog_post">
+		 <div class="img_hover">
+		   <a href="blog.html"><img class="img-responsive slick " src="image/blog_four.jpg" alt="images"></a>
+		 <div class="overlay">
+            
+			<ul class="hovers-icons">
+			<li class="hoveritems"><img src="image/white_heart.png" alt="icons"></li>
+			<li class="hoveritems"><img src="image/white_chat.png" alt="icons"></li>
+			</ul>
+			
+				
+            </div>
+			</div>
+		    <div class="blogcontent">
+			 <p class="contenthead"><a href="blog.html" class="contenthead">Sed ut perspiciatis unde omnis</a></p>
+			 <p class="contentdes">Admin&verbar;23-06-2018</p>
+			</div>
+           </div>		 
+	      </div>
+		  
+		  <div class="blog_image col-lg-4 col-sm-4 col-md-4 col-xs-12 ">
+	     <div class="blog_post">
+		 <div class="img_hover">
+		 <a href="blog.html"> <img class="img-responsive slick " src="image/blog_two.jpg" alt="images"></a>
+		 <div class="overlay">
+          
+			<ul class="hovers-icons">
+			<li class="hoveritems"><img src="image/white_heart.png" alt="icons"></li>
+			<li class="hoveritems"><img src="image/white_chat.png" alt="icons"></li>
+			</ul>
+			
+            </div>
+		  </div>
+		    <div class="blogcontent">
+		<p class="contenthead"><a href="blog.html" class="contenthead">Sed ut perspiciatis unde omnis</a></p>
+			 <p class="contentdes">Admin&verbar;24-06-2018</p>
+			</div>
+           </div>		 
+	      </div>
+	</div>
+		
+ </div>
+ </div>
+ </div><!--End-->
+ 
+ 
+ <!--sectionsix instagram-->
+ <div class="container-fluid sectionsix">
+    <div class="container">
+     <div class="bestseller">
+       <p class="heading">&nbsp;INSTAGRAM</p>
+       </div>
+	   
+     <div class="instagram_slider col-lg-12 col-sm-12 col-md-12 col-xs-12 wow slideInUp " role="toolbar">
+	   
+	       <div class="imagecontainer col-lg-3 col-sm-3 col-md-3 col-xs-12 ">
+		   <div class="instr">
+	        <a href="https://www.instagram.com/" target="_blank"> <img src="image/insta-pic-1.jpg" alt="image"  class="img-responsive slick"></a>
+			<div class="middle">
+               <img src="image/insta_gram.png" class="instra" alt="icons">
+			 </div>
+			</div>
+			</div>
+			
+			 <div class="imagecontainer col-lg-3 col-sm-3 col-md-3 col-xs-12 ">
+			<div class="instr">
+	       <a href="https://www.instagram.com/" target="_blank"><img src="image/insta-pic-3.jpg" alt="image"  class="img-responsive slick"></a>
+			 <div class="middle">
+           			<img src="image/insta_gram.png" class="instra" alt="icons">
+			
+			</div>
+            </div>
+			</div>
+			
+			
+			 <div class="imagecontainer col-lg-3 col-sm-3 col-md-3 col-xs-12 ">
+			 <div class="instr">
+	       	<a href="https://www.instagram.com/" target="_blank"><img src="image/insta-pic-2.jpg" alt="image"  class="img-responsive slick"></a>
+			<div class="middle">
+           <img src="image/insta_gram.png" class="instra" alt="icons">
+			</div>
+            </div>
+			</div>
+			 <div class="imagecontainer col-lg-3 col-sm-3 col-md-3 col-xs-12 ">
+			 <div class="instr">
+	        <a href="https://www.instagram.com/" target="_blank"> <img src="image/insta-pic-4.jpg" alt="image"  class="img-responsive slick"></a>
+			<div class="middle">
+           <img src="image/insta_gram.png" class="instra" alt="icons">
+			
+			</div>
+            </div>
+			</div>
+	  </div>
+	
+	</div>
+  </div><!--End-->
+  
+  <!-- footer section-->
+  <footer id="myFooter">
+  <div class="container-fluid foooter_section">
+     <div class="container">
+	     <div class="row">
+		     <div class="footer_header col-lg-12 col-sm-12 col-md-12 col-xs-12 ">
+			 <div class="footer_logo col-lg-2 col-sm-2 col-md-2 col-xs-12 hidden-sm hidden-md hidden-lg  ">
+				     <div class="logoproduct">
+					<a href="index.html"> <img src="image/footer_logo.png" class="img-responsive logo-footer" alt="image"></a>
+					 </div>
+				 </div>
+				 
+				 
+			     <div class="footersectionfirst col-lg-5 col-sm-5 col-md-5 col-xs-12 ">
+				     
+					 <div class="footer_news col-lg-12 col-sm-12 col-md-12 col-xs-12"> <h1 class="newletter"> NEWSLETTER </h1></div>
+					 
+					 <div class="contantmail col-lg-12 col-md-12 col-sm-12 col-xs-12">
+				        <div class="input-group">
+                            <input type="text" class="form-control email" placeholder="Enter your e-mail" name="search">
+                             <div class="input-group-btn">
+                                 <button class="btn btn-default" type="submit">
+								    <i class="fa fa-paper-plane" aria-hidden="true"></i>
+								 </button>
+                             </div>
+                         </div>
+                       
+				    </div>
+			     </div>
+				 <div class="footer_logo col-lg-2 col-sm-2 col-md-2 col-xs-12 hidden-xs ">
+				     <div class="logoproduct">
+					<a href="index.html"> <img src="image/footer_logo.png" class="img-responsive logo-footer" alt="image"></a>
+					 </div>
+				 </div>
+			     
+				 <div class="footercontentfirst col-lg-5 col-sm-5 col-md-5 col-xs-12 ">
+				 
+				 <div class="footercontent col-lg-12 col-md-12 col-sm-12 col-xs-12">
+				 <h1 class="content_head">LOREM IPSUM DOLOR SIT AMET</h1>	
+				 </div>
+				  <div class="content_right col-lg-12 col-md-12 col-sm-12 col-xs-12">
+				  <p class="content_newletter">Eum id veri aliquam ornatus, nibh brute te has. 
+				  Sed eros labore ei, congue ornatus oportere eum ea.Latine ornatus interesset his id<p>
+				</div>
+			</div>
+			  </div>
+		 	</div>
+			
+			<div class="border_arrow">
+			
+			
+			   <div class="footer-list col-lg-12 col-sm-12 col-md-12 col-xs-12 ">
+			    <div class="right-list col-lg-6 col-md-6 col-sm-6 col-xs-12">
+			         <div class="usefullink useful_link col-lg-6 col-sm-6 col-md-6 col-xs-12 ">
+				      <h5 class="useful">USEFUL LINKS </h5>
+                      <ul class="items">
+                        <li class="linkitems"><a class="linkhover" href="index.html">Home</a></li>
+                        <li class="linkitems"><a class="linkhover" href="#">Shop</a></li>
+                        <li class="linkitems"><a class="linkhover" href="blog.html">Blog</a></li>
+						<li class="linkitems"><a class="linkhover" href="about.html">About Us</a></li>
+                      </ul>
+				  </div>
+			   
+			      <div class="usefullink usefullink_recent col-lg-6 col-sm-6 col-md-6 col-xs-12 ">
+				      <h5 class="recent">RECENT POSTS</h5>
+                    <ul class="items">
+                        <li class="linkitems"><a class="linkhover" href="#">Sed ut perspiciatis unde omnis</a></li>
+                        <li class="linkitems"><a class="linkhover" href="#">Sed ut perspiciatis unde omnis</a></li>
+                        <li class="linkitems"><a class="linkhover" href="#">Sed ut perspiciatis unde omnis</a></li>
+						<li class="linkitems"><a class="linkhover" href="#">Sed ut perspiciatis unde omnis</a></li>
+                    </ul>
+				 
+				 </div>
+				 </div>
+			     <div class="left-list col-lg-6 col-md-6 col-sm-6 col-xs-12">
+				  <div class="usefullink usefullinks col-lg-6 col-sm-6 col-md-6 col-xs-12 ">
+				      <h5 class="userprofile">USER PROFILE </h5>
+                    <ul class="items">
+                        <li class="linkitems"><a class="linkhover" href="#">My Account</a></li>
+                        <li class="linkitems"><a class="linkhover" href="#">Check Out</a></li>
+                        <li class="linkitems"><a class="linkhover" href="#">Order Tracking</a></li>
+						  <li class="linkitems"><a class="linkhover" href="#">Shopping Cart</a></li>
+                    </ul>
+				  </div>
+				 
+				  <div class="usefullink usefullink_cont col-lg-6 col-sm-6 col-md-6 col-xs-12 ">
+				      <h5 class="contactus">CONTACT US</h5>
+                    <ul class="items" >
+                        <li class="linkitems" ><p class="linkhover"><i class="fa fa-map-marker"></i>&nbsp;&nbsp;&nbsp;&nbsp;No 90,John Street,NY</p></li>
+                        <li class="linkitems"><p class="linkhover"><i class="fa fa-phone" aria-hidden="true"></i><a href="tel:+123456789" class="linkhover">&nbsp;&nbsp;&nbsp;&nbsp;+123.456.789</a></p></li>
+                        <li class="linkitems"><p class="linkhover"><i class="fa fa-print" aria-hidden="true"></i>&nbsp;&nbsp;&nbsp;&nbsp;1 2345 6789 0123</p></li>
+						 <li class="linkitems"><p class="linkhover"><i class="fa fa-envelope" aria-hidden="true"></i><a href="mailto:menstore@gmail.com"  class="linkhover" target="_top">&nbsp;&nbsp;&nbsp;menstore@gmail.com</a></p></li>
+                    </ul>
+				  </div>
+				 </div>
+										
+			 </div>
+			 
+			</div>
+			<div class="footer_last">
+			<div class="row">
+			 <div class="socialmediaicons col-lg-6 col-sm-6 col-md-6 col-xs-12 ">
+			 <ul class="socialmediaicons">
+			    <li class="socialmediaicons"> <a href="https://www.facebook.com/" target="_blank" class="fa fa-facebook "></a></li>
+				<li class="socialmediaicons"> <a href="https://www.google-plus.com/" target="_blank" class="fa fa-google-plus"></a></li>
+			    <li class="socialmediaicons"> <a href="https://www.instagram.com/" target="_blank" class="fa fa-instagram"></a></li>
+	 		    <li class="socialmediaicons"> <a href="https://www.twitter.com/" target="_blank" class="fa fa-twitter twitter"></a></li>
+	 		    <li class="socialmediaicons"><a href="https://www.pinterest.com/" target="_blank" class="fa fa-pinterest pinterest"></a></li>
+		 	    </ul> 	         
+			</div>
+			
+			<div class="copywrite">
+			<p class="copyright"> &copy; Copyright 2018</p>
+			
+			</div>
+			</div>
+			
+			</div>
+	 </div>
+  </div>
+  </footer>
+  
+  
+  
+</body>
+</html>
